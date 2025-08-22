@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gemma-3 OCR | Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href="../assets/gemma3.png">
+</head>
+<body>
+    <div class="bg-gradient"></div>
+    <div class="container glass">
+        <header>
+            <img src="../assets/gemma3.png" alt="Gemma-3 Logo" class="logo">
+            <h1><span class="highlight">Gemma-3 OCR</span></h1>
+            <p class="subtitle">Extract structured text from images with AI</p>
+            <button id="dark-toggle" class="dark-toggle" title="Toggle dark mode">
+                <svg class="sun" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><path d="M12 1v2m0 18v2m11-11h-2M3 12H1m16.95 6.95-1.41-1.41M6.34 6.34 4.93 4.93m12.02 0-1.41 1.41M6.34 17.66l-1.41 1.41"/></svg>
+                <svg class="moon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/></svg>
+            </button>
+        </header>
+        <main>
+            <form id="upload-form">
+                <label for="image-upload" class="upload-label interactive">
+                    <span><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-upload-cloud"><polyline points="16 16 12 12 8 16"></polyline><line x1="12" y1="12" x2="12" y2="21"></line><path d="M20.39 18.39A5 5 0 0 0 18 9h-1.26A8 8 0 1 0 3 16.3"></path><polyline points="16 16 12 12 8 16"></polyline></svg> Upload Image</span>
+                    <input type="file" id="image-upload" accept="image/png, image/jpeg" required>
+                </label>
+                <div id="image-preview" class="image-preview hidden"></div>
+                <button type="submit" id="extract-btn" class="extract-btn" disabled>
+                  <span class="btn-text">Extract Text</span>
+                  <span class="loader hidden"></span>
+                </button>
+            </form>
+            <div id="result-container" class="result-container hidden">
+                <h2>Extracted Text</h2>
+                <div id="ocr-result" class="ocr-result"></div>
+            </div>
+        </main>
+        <footer>
+            <span>Made with <span class="heart">&#10084;</span> by Abdur Rahim using Gemma-3 Vision Model</span>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html> 

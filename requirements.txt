@@ -1,0 +1,5 @@
+streamlit 
+ollama 
+pillow
+flask
+flask-cors
